@@ -8,3 +8,4 @@
 ## Open Questions
 
 - (add items here)
+Omar: FrontEnd Login Page Will Be Done By Friday
