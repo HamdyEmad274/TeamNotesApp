@@ -19,3 +19,4 @@ Omar: FrontEnd Login Page Will Be Done By Friday
 
 ## Contact
 - Phone : 04565254651
+- Email : test@email.com
