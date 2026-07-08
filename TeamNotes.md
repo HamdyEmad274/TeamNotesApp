@@ -9,3 +9,4 @@
 
 - (add items here)
 Sara: backend with authentication endpoints will be done by friday.
+Omar: FrontEnd Login Page Will Be Done By Friday
