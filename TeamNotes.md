@@ -14,3 +14,5 @@ Omar: FrontEnd Login Page Will Be Done By Friday
 ## FAQ
 - Q: Test Question
     A: Test Answer.
+- Q: Test Question 2
+    A: Test Answer 2.
