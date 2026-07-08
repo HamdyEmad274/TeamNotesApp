@@ -8,3 +8,4 @@
 ## Open Questions
 
 - (add items here)
+Sara: backend with authentication endpoints will be done by friday.
